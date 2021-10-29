@@ -1,8 +1,9 @@
 # ctx : context
 
-ctx is an abbreviation of the word context.
+## ctx is an abbreviation of the word context.
 
-ctx is used inside of a handler in java.
+## ctx is used inside of a handler in java.
+
 > Revature Connect / Manuals / Training Notes / Week 3 / Thur JS Cont Javalin
 - "Javalin uses what it calls HTTP Handlers to take in requests and return responses. There are four main types of handlers"
 - "Endpoint Handlers - pertains to a particular endpoint (URI) and HTTP verb.  These will be used most often to handle requests."
@@ -13,7 +14,8 @@ ctx is used inside of a handler in java.
 - "The context object has the request information and methods to build the information in the response."
 
 
-ctx is used with lambda functions.
+## ctx is used with lambda functions.
+
 > Revature Pro/Week 3/ Day 2/ Lambdas
 - The Value Is Returned By Default
 > Revatue Pro / Week 3 / Day 2 / Functional Interfaces
@@ -26,7 +28,8 @@ ctx is used with lambda functions.
 - "When creating a lambda, a temporary class is created that implements the interface; then, the method defined in the interface is given the implementation proved in the lambda expression; then an object of the class is created so the method can be called."
 
 
-ctx has status codes used when interfacing with a database.
+## ctx has status codes used when interfacing with a database.
+
 > Revature Connect / Manuals / Training Notes / Week 3 / Thur JS Cont Javalin
 #### 1. 100's - Information
 - 101 : Switching Protocols
